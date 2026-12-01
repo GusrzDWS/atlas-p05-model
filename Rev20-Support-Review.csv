@@ -1,0 +1,309 @@
+﻿Ref,Review,Pipe,Start X ft,Start Y ft,End X ft,End Y ft,Plan length ft,Details
+SR-001,Fitting at joist crossing,E-M-NORTH-S01,66.95861,58.94129,66.95861,58.94129,0.0,Direct clip would overlap E-L-037. Coordinate the adjacent support.
+SR-002,Fitting at joist crossing,E-M-NORTH-S02,397.8677,58.94129,397.8677,58.94129,0.0,Direct clip would overlap E-T-098. Coordinate the adjacent support.
+SR-003,Fitting at joist crossing,F-MAIN-N-01-S03,632.04951,58.94129,632.04951,58.94129,0.0,Direct clip would overlap F-FIT-015. Coordinate the adjacent support.
+SR-004,Fitting at joist crossing,F-MAIN-N-01-S03,662.59497,58.94129,662.59497,58.94129,0.0,Direct clip would overlap F-V4-CR-1. Coordinate the adjacent support.
+SR-005,Fitting at joist crossing,F-MAIN-N-01-S10,845.8677,58.94129,845.8677,58.94129,0.0,Direct clip would overlap F-V4-NE-2. Coordinate the adjacent support.
+SR-006,End support distance,E-M-NORTH-S01,66.39982,58.94129,72.04951,58.94129,5.6497,Plan distance 5.65 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-007,Long support spacing,E-M-NORTH-S01,392.77679,58.94129,402.95861,58.94129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-008,Long support spacing,F-MAIN-N-01-S03,626.95861,58.94129,637.14042,58.94129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-009,Long support spacing,F-MAIN-N-01-S03,657.50406,58.94129,667.68588,58.94129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-010,Long support spacing,F-MAIN-N-01-S10,840.77679,58.94129,850.95861,58.94129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-011,Crossing inside girder depth,E-M-NORTH-S01,120.41315,58.94129,120.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 3. Check actual web/seat clearance.
+SR-012,Crossing inside girder depth,E-M-NORTH-S01,176.41315,58.94129,176.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 4. Check actual web/seat clearance.
+SR-013,Crossing inside girder depth,E-M-NORTH-S01,232.41315,58.94129,232.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 5. Check actual web/seat clearance.
+SR-014,Crossing inside girder depth,E-M-NORTH-S01,288.41315,58.94129,288.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 6. Check actual web/seat clearance.
+SR-015,Crossing inside girder depth,E-M-NORTH-S01,344.41315,58.94129,344.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 7. Check actual web/seat clearance.
+SR-016,Crossing inside girder depth,E-M-NORTH-S03,400.41315,58.94129,400.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 8. Check actual web/seat clearance.
+SR-017,Crossing inside girder depth,E-M-NORTH-S04,456.41315,58.94129,456.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 9. Check actual web/seat clearance.
+SR-018,Crossing inside girder depth,F-MAIN-N-01-S01,512.41315,58.94129,512.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 10. Check actual web/seat clearance.
+SR-019,Crossing inside girder depth,F-MAIN-N-01-S01,568.41315,58.94129,568.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 11. Check actual web/seat clearance.
+SR-020,Crossing inside girder depth,F-MAIN-N-01-S02,624.41315,58.94129,624.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 12. Check actual web/seat clearance.
+SR-021,Crossing inside girder depth,F-MAIN-N-01-S06,680.41315,58.94129,680.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 13. Check actual web/seat clearance.
+SR-022,Crossing inside girder depth,F-MAIN-N-01-S07,736.41315,58.94129,736.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 14. Check actual web/seat clearance.
+SR-023,Crossing inside girder depth,F-MAIN-N-01-S07,792.41315,58.94129,792.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 15. Check actual web/seat clearance.
+SR-024,Crossing inside girder depth,F-MAIN-N-01-S10,848.41315,58.94129,848.41315,58.94129,0.0,Pipe crown enters the modeled 66-in girder depth by 13.3 in at grid 16. Check actual web/seat clearance.
+SR-025,End support distance,F-AD056-01-S01,724.18648,83.69129,728.77679,83.69129,4.5903,Plan distance 4.59 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-026,End support distance,E-B-NW-LOOP-1-S02,6.39982,89.94129,11.03815,89.94129,4.6383,Plan distance 4.64 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-027,End support distance,E-B-NW-LOOP-1-S01,61.87148,89.94129,66.39982,89.94129,4.5283,Plan distance 4.53 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-028,End support distance,F-SB09-1-01-S01,730.41315,89.94129,733.8677,89.94129,3.4545,Plan distance 3.45 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-029,Fitting at joist crossing,F-CMC4-01-S01,840.77679,89.94129,840.77679,89.94129,0.0,Direct clip would overlap F-FIT-060. Coordinate the adjacent support.
+SR-030,End support distance,F-CMC4-01-S01,835.68588,89.94129,842.37315,89.94129,6.6873,Plan distance 6.69 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-031,End support distance,E-B-AD005-S01,6.39982,114.94129,11.03815,114.94129,4.6383,Plan distance 4.64 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-032,End support distance,E-B-SHEETER-COMMON-S01,398.39982,121.19129,402.95861,121.19129,4.5588,Plan distance 4.56 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-033,End support distance,E-B-AD006-S01,6.39982,127.44129,11.03815,127.44129,4.6383,Plan distance 4.64 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-034,Fitting at joist crossing,F-AD062-01-S01,789.8677,127.44129,789.8677,127.44129,0.0,Direct clip would overlap F-FIT-053. Coordinate the adjacent support.
+SR-035,End support distance,F-AD062-01-S01,765.46648,127.44129,769.50406,127.44129,4.0376,Plan distance 4.04 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-036,End support distance,F-AD062-01-S01,784.77679,127.44129,790.19982,127.44129,5.423,Plan distance 5.42 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-037,End support distance,E-B-AD007-S01,6.39982,133.69129,11.03815,133.69129,4.6383,Plan distance 4.64 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-038,Fitting at joist crossing,E-M-MIDDLE-S01,66.95861,146.19129,66.95861,146.19129,0.0,Direct clip would overlap E-T-040. Coordinate the adjacent support.
+SR-039,Fitting at joist crossing,E-M-MIDDLE-S04,184.04951,146.19129,184.04951,146.19129,0.0,Direct clip would overlap E-V-039. Coordinate the adjacent support.
+SR-040,Fitting at joist crossing,E-M-MIDDLE-S06,357.14042,146.19129,357.14042,146.19129,0.0,Direct clip would overlap E-T-085. Coordinate the adjacent support.
+SR-041,Fitting at joist crossing,E-M-MIDDLE-S07,397.8677,146.19129,397.8677,146.19129,0.0,Direct clip would overlap E-X-102. Coordinate the adjacent support.
+SR-042,Fitting at joist crossing,E-M-MIDDLE-S09,428.41315,146.19129,428.41315,146.19129,0.0,Direct clip would overlap E-T-114. Coordinate the adjacent support.
+SR-043,Fitting at joist crossing,F-MAIN-M-01-S01,637.14042,146.19129,637.14042,146.19129,0.0,Direct clip would overlap F-V4-MI-1. Coordinate the adjacent support.
+SR-044,Fitting at joist crossing,F-MAIN-M-01-S05,693.14042,146.19129,693.14042,146.19129,0.0,Direct clip would overlap F-FIT-032. Coordinate the adjacent support.
+SR-045,Fitting at joist crossing,F-MAIN-M-01-S06,789.8677,146.19129,789.8677,146.19129,0.0,Direct clip would overlap F-FIT-054. Coordinate the adjacent support.
+SR-046,Fitting at joist crossing,F-MAIN-M-01-S08,840.77679,146.19129,840.77679,146.19129,0.0,Direct clip would overlap F-V4-ME-1. Coordinate the adjacent support.
+SR-047,End support distance,E-M-MIDDLE-S01,66.39982,146.19129,72.04951,146.19129,5.6497,Plan distance 5.65 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-048,Long support spacing,E-M-MIDDLE-S05,178.95861,146.19129,189.14042,146.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-049,Long support spacing,E-M-MIDDLE-S06,352.04951,146.19129,362.23133,146.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-050,Long support spacing,E-M-MIDDLE-S06,392.77679,146.19129,402.95861,146.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-051,Long support spacing,E-M-MIDDLE-S09,423.32224,146.19129,433.50406,146.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-052,Long support spacing,F-MAIN-M-01-S01,632.04951,146.19129,642.23133,146.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-053,Long support spacing,F-MAIN-M-01-S05,688.04951,146.19129,698.23133,146.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-054,Long support spacing,F-MAIN-M-01-S06,784.77679,146.19129,794.95861,146.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-055,Long support spacing,F-MAIN-M-01-S07,835.68588,146.19129,845.8677,146.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-056,End support distance,E-B-AD008-S01,6.39982,152.44129,11.03815,152.44129,4.6383,Plan distance 4.64 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-057,End support distance,E-B-AD021-S01,332.58648,152.44129,336.77679,152.44129,4.1903,Plan distance 4.19 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-058,End support distance,E-B-AD021-S01,352.04951,152.44129,356.99982,152.44129,4.9503,Plan distance 4.95 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-059,Fitting at joist crossing,E-B-AD031-1-S01,438.59497,152.44129,438.59497,152.44129,0.0,Direct clip would overlap E-T-123. Coordinate the adjacent support.
+SR-060,End support distance,E-B-EAST-UPPER-1H-2-S01,428.63982,152.44129,433.50406,152.44129,4.8642,Plan distance 4.86 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-061,End support distance,E-B-AD031-1-S01,433.50406,152.44129,443.49315,152.44129,9.9891,Plan distance 9.99 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-062,Fitting at joist crossing,F-STITCH-UP-1-01-S02,581.14042,158.69129,581.14042,158.69129,0.0,Direct clip would overlap F-FIT-007. Coordinate the adjacent support.
+SR-063,Fitting at joist crossing,F-STITCH-UP-15-01-S03,632.04951,158.69129,632.04951,158.69129,0.0,Direct clip would overlap F-FIT-017. Coordinate the adjacent support.
+SR-064,End support distance,F-STITCH-UP-075-01-S02,540.77315,158.69129,545.50406,158.69129,4.7309,Plan distance 4.73 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-065,Long support spacing,F-STITCH-UP-1-01-S02,576.04951,158.69129,586.23133,158.69129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-066,Long support spacing,F-STITCH-UP-15-01-S03,626.95861,158.69129,637.14042,158.69129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-067,End support distance,F-STITCH-UP-15-01-S01,637.14042,158.69129,640.27982,158.69129,3.1394,Plan distance 3.14 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-068,Fitting at joist crossing,F-AD049-01-S01,682.95861,158.69129,682.95861,158.69129,0.0,Direct clip would overlap R20-TURN-AD049. Coordinate the adjacent support.
+SR-069,End support distance,F-AD049-01-S01,682.62648,158.69129,688.04951,158.69129,5.423,Plan distance 5.42 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-070,End support distance,E-M-WEST-UPPER-S01,6.39982,164.94129,11.03815,164.94129,4.6383,Plan distance 4.64 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-071,End support distance,E-M-WEST-UPPER-S02,61.87148,164.94129,66.39982,164.94129,4.5283,Plan distance 4.53 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-072,End support distance,E-B-AD022-S01,352.04951,164.94129,356.99982,164.94129,4.9503,Plan distance 4.95 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-073,Fitting at joist crossing,F-AD050-01-S01,682.95861,164.94129,682.95861,164.94129,0.0,Direct clip would overlap R20-TURN-AD050. Coordinate the adjacent support.
+SR-074,End support distance,F-AD050-01-S01,682.63982,164.94129,688.04951,164.94129,5.4097,Plan distance 5.41 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-075,End support distance,F-AD051-01-S01,683.49315,171.19129,688.04951,171.19129,4.5564,Plan distance 4.56 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-076,No clear joist crossing,E-B-AD003-S01,6.39982,177.44129,10.91982,177.44129,4.52,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-077,Fitting at joist crossing,E-B-AD024-S01,357.14042,177.44129,357.14042,177.44129,0.0,Direct clip would overlap E-T-089. Coordinate the adjacent support.
+SR-078,Fitting at joist crossing,E-B-AD024-S01,387.68588,177.44129,387.68588,177.44129,0.0,Direct clip would overlap R20-TURN-AD024. Coordinate the adjacent support.
+SR-079,End support distance,E-B-AD024-S01,356.99982,177.44129,362.23133,177.44129,5.2315,Plan distance 5.23 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-080,End support distance,E-B-AD024-S01,382.59497,177.44129,387.75982,177.44129,5.1648,Plan distance 5.16 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-081,Fitting at joist crossing,F-KOL-N-25-01-S03,835.68588,177.44129,835.68588,177.44129,0.0,Direct clip would overlap F-V-KOL-N-E. Coordinate the adjacent support.
+SR-082,End support distance,F-KOL-N-15-02-S01,689.45315,177.44129,693.14042,177.44129,3.6873,Plan distance 3.69 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-083,Long support spacing,F-KOL-N-25-01-S03,830.59497,177.44129,840.77679,177.44129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-084,Fitting at joist crossing,E-B-T480-HEADER-S01,66.95861,183.69129,66.95861,183.69129,0.0,Direct clip would overlap E-T-045. Coordinate the adjacent support.
+SR-085,Fitting at joist crossing,E-B-T480-HEADER-S04,143.32224,183.69129,143.32224,183.69129,0.0,Direct clip would overlap E-T-058. Coordinate the adjacent support.
+SR-086,End support distance,E-B-T480-HEADER-S01,66.39982,183.69129,72.04951,183.69129,5.6497,Plan distance 5.65 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-087,Long support spacing,E-B-T480-HEADER-S04,138.23133,183.69129,148.41315,183.69129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-088,End support distance,E-B-EAST-LOWER-HEADER-S01,398.39982,183.69129,402.95861,183.69129,4.5588,Plan distance 4.56 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-089,Fitting at joist crossing,F-KOL-C-15-01-S02,708.41315,183.69129,708.41315,183.69129,0.0,Direct clip would overlap F-FIT-034. Coordinate the adjacent support.
+SR-090,Long support spacing,F-KOL-C-15-01-S02,703.32224,183.69129,713.50406,183.69129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-091,Fitting at joist crossing,E-B-AD016-S01,178.95861,189.94129,178.95861,189.94129,0.0,Direct clip would overlap E-T-067. Coordinate the adjacent support.
+SR-092,End support distance,E-B-AD016-S01,173.8677,189.94129,180.46648,189.94129,6.5988,Plan distance 6.60 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-093,Fitting at joist crossing,E-B-AD020-1-S01,331.68588,189.94129,331.68588,189.94129,0.0,Direct clip would overlap E-L-079. Coordinate the adjacent support.
+SR-094,End support distance,E-B-AD020-1-S01,331.33315,189.94129,336.77679,189.94129,5.4436,Plan distance 5.44 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-095,End support distance,E-B-CMC-CENTRAL-1H-2-S01,352.04951,189.94129,356.99982,189.94129,4.9503,Plan distance 4.95 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-096,End support distance,E-B-AD035-S01,449.38648,189.94129,453.8677,189.94129,4.4812,Plan distance 4.48 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-097,End support distance,E-B-AD017-S01,180.46648,202.44129,184.04951,202.44129,3.583,Plan distance 3.58 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-098,End support distance,E-B-AD017-S01,209.50406,202.44129,213.85315,202.44129,4.3491,Plan distance 4.35 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-099,End support distance,E-B-AD033-2-S01,449.38648,202.44129,453.8677,202.44129,4.4812,Plan distance 4.48 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-100,End support distance,F-AD054-02-S01,708.50648,208.69129,713.50406,208.69129,4.9976,Plan distance 5.00 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-101,Fitting at joist crossing,E-M-WEST-MIDDLE-S04,51.70482,214.94129,51.70482,214.94129,0.0,Direct clip would overlap E-T-029. Coordinate the adjacent support.
+SR-102,Fitting at joist crossing,E-M-WEST-MIDDLE-S06,56.78815,214.94129,56.78815,214.94129,0.0,Direct clip would overlap E-T-032. Coordinate the adjacent support.
+SR-103,End support distance,E-M-WEST-MIDDLE-S01,6.39982,214.94129,11.03815,214.94129,4.6383,Plan distance 4.64 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-104,Long support spacing,E-M-WEST-MIDDLE-S04,46.62148,214.94129,61.87148,214.94129,15.25,Plan distance 15.25 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-105,End support distance,E-M-WEST-MIDDLE-S07,61.87148,214.94129,66.39982,214.94129,4.5283,Plan distance 4.53 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-106,End support distance,F-KOL-S-15-01-S03,779.68588,214.94129,783.05315,214.94129,3.3673,Plan distance 3.37 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-107,Fitting at joist crossing,F-STITCH-LOW-1-01-S02,632.04951,221.19129,632.04951,221.19129,0.0,Direct clip would overlap F-FIT-016. Coordinate the adjacent support.
+SR-108,End support distance,F-STITCH-LOW-075-01-S01,541.50648,221.19129,545.50406,221.19129,3.9976,Plan distance 4.00 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-109,Long support spacing,F-STITCH-LOW-1-01-S03,626.95861,221.19129,637.14042,221.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-110,End support distance,F-STITCH-LOW-1-01-S01,637.14042,221.19129,640.27982,221.19129,3.1394,Plan distance 3.14 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-111,No clear joist crossing,E-B-AD002-S01,6.39982,233.69129,9.55982,233.69129,3.16,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-112,End support distance,E-B-AD018-S01,180.46648,239.94129,184.04951,239.94129,3.583,Plan distance 3.58 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-113,Fitting at joist crossing,E-M-SOUTH-S02,11.03815,246.19129,11.03815,246.19129,0.0,Direct clip would overlap E-T-016. Coordinate the adjacent support.
+SR-114,Fitting at joist crossing,E-M-SOUTH-S02,36.45482,246.19129,36.45482,246.19129,0.0,Direct clip would overlap E-T-027. Coordinate the adjacent support.
+SR-115,Fitting at joist crossing,E-M-SOUTH-S05,66.95861,246.19129,66.95861,246.19129,0.0,Direct clip would overlap E-T-050. Coordinate the adjacent support.
+SR-116,Fitting at joist crossing,E-M-SOUTH-S09,184.04951,246.19129,184.04951,246.19129,0.0,Direct clip would overlap E-V-037. Coordinate the adjacent support.
+SR-117,Fitting at joist crossing,E-M-SOUTH-S10,387.68588,246.19129,387.68588,246.19129,0.0,Direct clip would overlap E-T-094. Coordinate the adjacent support.
+SR-118,Fitting at joist crossing,E-M-SOUTH-S12,397.8677,246.19129,397.8677,246.19129,0.0,Direct clip would overlap E-T-106. Coordinate the adjacent support.
+SR-119,Fitting at joist crossing,F-MAIN-S-01-S01,637.14042,246.19129,637.14042,246.19129,0.0,Direct clip would overlap F-V4-SI-1. Coordinate the adjacent support.
+SR-120,Fitting at joist crossing,F-MAIN-S-01-S03,642.23133,246.19129,642.23133,246.19129,0.0,Direct clip would overlap F-V4-SI-2. Coordinate the adjacent support.
+SR-121,Fitting at joist crossing,F-MAIN-S-01-S06,840.77679,246.19129,840.77679,246.19129,0.0,Direct clip would overlap F-V4-SE-1. Coordinate the adjacent support.
+SR-122,End support distance,E-M-SOUTH-S02,6.39982,246.19129,16.12148,246.19129,9.7217,Plan distance 9.72 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-123,Long support spacing,E-M-SOUTH-S02,31.37148,246.19129,41.53815,246.19129,10.1667,Plan distance 10.17 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-124,Long support spacing,E-M-SOUTH-S04,61.87148,246.19129,72.04951,246.19129,10.178,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-125,Long support spacing,E-M-SOUTH-S09,178.95861,246.19129,189.14042,246.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-126,Long support spacing,E-M-SOUTH-S10,382.59497,246.19129,392.77679,246.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-127,Long support spacing,E-M-SOUTH-S12,392.77679,246.19129,402.95861,246.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-128,Long support spacing,F-MAIN-S-01-S01,632.04951,246.19129,647.32224,246.19129,15.2727,Plan distance 15.27 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-129,Long support spacing,F-MAIN-S-01-S05,835.68588,246.19129,845.8677,246.19129,10.1818,Plan distance 10.18 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-130,Fitting at joist crossing,E-B-NW-LOOP-2-S01,6.39982,114.94129,6.39982,114.94129,0.0,Direct clip would overlap E-T-002. Coordinate the adjacent support.
+SR-131,Fitting at joist crossing,E-B-NW-LOOP-2-S02,6.39982,127.44129,6.39982,127.44129,0.0,Direct clip would overlap E-T-003. Coordinate the adjacent support.
+SR-132,Fitting at joist crossing,E-B-NW-LOOP-2-S03,6.39982,133.69129,6.39982,133.69129,0.0,Direct clip would overlap E-T-004. Coordinate the adjacent support.
+SR-133,Fitting at joist crossing,E-B-NW-LOOP-2-S04,6.39982,152.44129,6.39982,152.44129,0.0,Direct clip would overlap E-T-005. Coordinate the adjacent support.
+SR-134,Fitting at joist crossing,E-B-NW-LOOP-2-S06,6.39982,164.94129,6.39982,164.94129,0.0,Direct clip would overlap E-T-007. Coordinate the adjacent support.
+SR-135,Fitting at joist crossing,E-M-WEST-S01,6.39982,177.44129,6.39982,177.44129,0.0,Direct clip would overlap E-T-008. Coordinate the adjacent support.
+SR-136,Fitting at joist crossing,E-M-WEST-S03,6.39982,214.94129,6.39982,214.94129,0.0,Direct clip would overlap E-T-010. Coordinate the adjacent support.
+SR-137,Fitting at joist crossing,E-M-WEST-S05,6.39982,233.69129,6.39982,233.69129,0.0,Direct clip would overlap E-T-012. Coordinate the adjacent support.
+SR-138,End support distance,E-B-NW-LOOP-2-S01,6.39982,89.94129,6.39982,96.19129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-139,Long support spacing,E-B-NW-LOOP-2-S01,6.39982,108.69129,6.39982,121.19129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-140,Long support spacing,E-B-NW-LOOP-2-S02,6.39982,121.19129,6.39982,139.94129,18.75,Plan distance 18.75 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-141,Long support spacing,E-B-NW-LOOP-2-S04,6.39982,146.19129,6.39982,158.69129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-142,Long support spacing,E-M-WEST-S01,6.39982,158.69129,6.39982,171.19129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-143,Long support spacing,E-M-WEST-S01,6.39982,171.19129,6.39982,183.69129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-144,Long support spacing,E-M-WEST-S04,6.39982,208.69129,6.39982,221.19129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-145,Long support spacing,E-M-WEST-S05,6.39982,227.44129,6.39982,239.94129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-146,End support distance,E-M-WEST-S06,6.39982,239.94129,6.39982,246.19129,6.25,Plan distance 6.25 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-147,No clear joist crossing,R20-RETURN-AD002,9.55982,227.50129,9.55982,233.69129,6.19,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-148,End support distance,E-B-AD001-S01,10.39982,246.19129,10.39982,252.44129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-149,No clear joist crossing,R20-RETURN-AD003,10.91982,171.47462,10.91982,177.44129,5.9667,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-150,No clear joist crossing,R20-RETURN-AD005,11.39982,114.94129,11.39982,115.76796,0.8267,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-151,No clear joist crossing,R20-RETURN-AD006,11.39982,127.44129,11.39982,128.27462,0.8333,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-152,No clear joist crossing,R20-RETURN-AD007,11.39982,133.69129,11.39982,139.76796,6.0767,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-153,No clear joist crossing,R20-RETURN-AD008,11.39982,151.76796,11.39982,152.44129,0.6733,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-154,No clear joist crossing,E-B-AD004-S01,12.50648,210.06129,12.50648,214.94129,4.88,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-155,No clear joist crossing,E-B-AD009-S01,28.62648,214.94129,28.62648,217.94129,3.0,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-156,End support distance,E-B-AD010-S01,37.46648,246.19129,37.46648,252.44129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-157,No clear joist crossing,E-B-AD012-S01,52.62648,214.94129,52.62648,217.94129,3.0,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-158,No clear joist crossing,E-B-AD011-S01,56.17315,210.35462,56.17315,214.94129,4.5867,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-159,Fitting at joist crossing,E-M-GRID2-S01,66.39982,89.94129,66.39982,89.94129,0.0,Direct clip would overlap E-T-038. Coordinate the adjacent support.
+SR-160,Fitting at joist crossing,E-M-GRID2-S03,66.39982,146.19129,66.39982,146.19129,0.0,Direct clip would overlap E-T-040. Coordinate the adjacent support.
+SR-161,Fitting at joist crossing,E-M-GRID2-S06,66.39982,164.94129,66.39982,164.94129,0.0,Direct clip would overlap E-T-043. Coordinate the adjacent support.
+SR-162,Fitting at joist crossing,E-M-GRID2-S08,66.39982,183.69129,66.39982,183.69129,0.0,Direct clip would overlap E-T-045. Coordinate the adjacent support.
+SR-163,Fitting at joist crossing,E-M-GRID2-S10,66.39982,214.94129,66.39982,214.94129,0.0,Direct clip would overlap E-T-047. Coordinate the adjacent support.
+SR-164,End support distance,E-M-GRID2-S01,66.39982,58.94129,66.39982,64.94129,6.0,Plan distance 6.00 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-165,Long support spacing,E-M-GRID2-S01,66.39982,83.69129,66.39982,96.19129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-166,Long support spacing,E-M-GRID2-S02,66.39982,139.94129,66.39982,152.44129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-167,Long support spacing,E-M-GRID2-S08,66.39982,158.69129,66.39982,171.19129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-168,Long support spacing,E-M-GRID2-S08,66.39982,177.44129,66.39982,189.94129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-169,Long support spacing,E-M-GRID2-S12,66.39982,208.69129,66.39982,221.19129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-170,End support distance,E-M-GRID2-S12,66.39982,239.94129,66.39982,246.19129,6.25,Plan distance 6.25 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-171,No clear joist crossing,E-B-AD013-S01,93.90648,183.69129,93.90648,189.87462,6.1833,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-172,No clear joist crossing,E-B-AD014-S01,118.90648,183.69129,118.90648,189.22129,5.53,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-173,No clear joist crossing,E-B-AD015-S01,143.83982,183.69129,143.83982,189.08796,5.3967,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-174,No clear joist crossing,R20-RETURN-AD016,173.21315,189.94129,173.21315,191.20796,1.2667,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-175,Fitting at joist crossing,E-M-RETURN-S02,180.46648,152.44129,180.46648,152.44129,0.0,Direct clip would overlap E-V-029. Coordinate the adjacent support.
+SR-176,Fitting at joist crossing,E-M-RETURN-S02,180.46648,183.69129,180.46648,183.69129,0.0,Direct clip would overlap E-T-066. Coordinate the adjacent support.
+SR-177,Fitting at joist crossing,E-M-RETURN-S03,180.46648,189.94129,180.46648,189.94129,0.0,Direct clip would overlap E-T-067. Coordinate the adjacent support.
+SR-178,Fitting at joist crossing,E-M-RETURN-S04,180.46648,202.44129,180.46648,202.44129,0.0,Direct clip would overlap E-T-068. Coordinate the adjacent support.
+SR-179,Fitting at joist crossing,E-M-RETURN-S05,180.46648,239.94129,180.46648,239.94129,0.0,Direct clip would overlap E-T-069. Coordinate the adjacent support.
+SR-180,End support distance,E-M-RETURN-S02,180.46648,146.19129,180.46648,158.69129,12.5,Plan distance 12.50 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-181,Long support spacing,E-M-RETURN-S02,180.46648,177.44129,180.46648,196.19129,18.75,Plan distance 18.75 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-182,Long support spacing,E-M-RETURN-S05,180.46648,196.19129,180.46648,208.69129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-183,End support distance,E-M-RETURN-S05,180.46648,233.69129,180.46648,246.19129,12.5,Plan distance 12.50 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-184,No clear joist crossing,R20-RETURN-AD017,213.85315,202.44129,213.85315,204.47462,2.0333,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-185,No clear joist crossing,R20-RETURN-AD018,217.57315,239.94129,217.57315,241.08796,1.1467,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-186,No clear joist crossing,E-B-AD019-S01,272.89315,240.04796,272.89315,246.19129,6.1433,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-187,Fitting at joist crossing,E-B-AD020-2-S01,331.33315,196.19129,331.33315,196.19129,0.0,Direct clip would overlap AD020-EL. Coordinate the adjacent support.
+SR-188,No clear joist crossing,E-B-AD020-2-S01,331.33315,189.94129,331.33315,196.23462,6.2933,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-189,No clear joist crossing,R20-RETURN-AD021,332.58648,152.44129,332.58648,154.94129,2.5,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-190,No clear joist crossing,R20-RETURN-AD022,334.99982,164.94129,334.99982,170.79462,5.8533,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-191,End support distance,E-B-AD023-S01,337.38648,189.94129,337.38648,196.19129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-192,Fitting at joist crossing,E-B-CMC-CENTRAL-2-S02,356.99982,152.44129,356.99982,152.44129,0.0,Direct clip would overlap E-T-087. Coordinate the adjacent support.
+SR-193,Fitting at joist crossing,E-B-CMC-CENTRAL-2-S03,356.99982,164.94129,356.99982,164.94129,0.0,Direct clip would overlap E-T-088. Coordinate the adjacent support.
+SR-194,Fitting at joist crossing,E-B-CMC-CENTRAL-2-S04,356.99982,177.44129,356.99982,177.44129,0.0,Direct clip would overlap E-T-089. Coordinate the adjacent support.
+SR-195,End support distance,E-B-CMC-CENTRAL-2-S03,356.99982,146.19129,356.99982,158.69129,12.5,Plan distance 12.50 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-196,Long support spacing,E-B-CMC-CENTRAL-2-S03,356.99982,158.69129,356.99982,171.19129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-197,Long support spacing,E-B-CMC-CENTRAL-2-S04,356.99982,171.19129,356.99982,183.69129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-198,End support distance,E-B-CMC-CENTRAL-1H-1-S01,356.99982,183.69129,356.99982,189.94129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-199,Fitting at joist crossing,R20-RETURN-AD024,387.75982,183.69129,387.75982,183.69129,0.0,Direct clip would overlap AD024-EL. Coordinate the adjacent support.
+SR-200,No clear joist crossing,R20-RETURN-AD024,387.75982,177.44129,387.75982,183.71462,6.2733,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-201,Fitting at joist crossing,E-B-AD025-S02,388.57315,239.94129,388.57315,239.94129,0.0,Direct clip would overlap AD025-EL. Coordinate the adjacent support.
+SR-202,No clear joist crossing,E-B-AD025-S01,388.57315,239.92796,388.57315,246.19129,6.2633,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-203,Fitting at joist crossing,E-M-GRID8-S02,398.39982,121.19129,398.39982,121.19129,0.0,Direct clip would overlap E-T-100. Coordinate the adjacent support.
+SR-204,Fitting at joist crossing,E-M-GRID8-S04,398.39982,146.19129,398.39982,146.19129,0.0,Direct clip would overlap E-X-102. Coordinate the adjacent support.
+SR-205,Fitting at joist crossing,E-M-GRID8-S06,398.39982,183.69129,398.39982,183.69129,0.0,Direct clip would overlap E-T-104. Coordinate the adjacent support.
+SR-206,End support distance,E-M-GRID8-S02,398.39982,58.94129,398.39982,64.94129,6.0,Plan distance 6.00 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-207,Long support spacing,E-M-GRID8-S02,398.39982,114.94129,398.39982,127.44129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-208,Long support spacing,E-M-GRID8-S03,398.39982,139.94129,398.39982,152.44129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-209,Long support spacing,E-M-GRID8-S06,398.39982,177.44129,398.39982,189.94129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-210,End support distance,E-M-GRID8-S07,398.39982,239.94129,398.39982,246.19129,6.25,Plan distance 6.25 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-211,End support distance,E-B-AD026-S01,426.61315,114.94129,426.61315,121.19129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-212,No clear joist crossing,E-B-EAST-UPPER-1H-1-S01,428.63982,146.19129,428.63982,152.44129,6.25,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-213,End support distance,E-B-AD027-S01,429.57315,121.19129,429.57315,127.44129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-214,Fitting at joist crossing,E-B-EAST-LOWER-LEFT-S01,432.41315,196.19129,432.41315,196.19129,0.0,Direct clip would overlap E-T-120. Coordinate the adjacent support.
+SR-215,End support distance,E-B-EAST-LOWER-LEFT-S01,432.41315,183.69129,432.41315,189.94129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-216,End support distance,E-B-EAST-LOWER-LEFT-S01,432.41315,189.94129,432.41315,202.44129,12.5,Plan distance 12.50 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-217,No clear joist crossing,E-B-AD028-S01,438.33315,151.23462,438.33315,152.44129,1.2067,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-218,No clear joist crossing,R20-RETURN-AD029,439.62648,193.28796,439.62648,196.19129,2.9033,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-219,No clear joist crossing,R20-RETURN-AD030,441.41315,202.44129,441.41315,204.75462,2.3133,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-220,No clear joist crossing,E-B-AD031-2-S01,443.49315,150.96796,443.49315,152.44129,1.4733,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-221,Fitting at joist crossing,E-B-EAST-LOWER-RIGHT-S01,449.38648,189.94129,449.38648,189.94129,0.0,Direct clip would overlap E-T-129. Coordinate the adjacent support.
+SR-222,End support distance,E-B-EAST-LOWER-RIGHT-S01,449.38648,183.69129,449.38648,196.19129,12.5,Plan distance 12.50 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-223,End support distance,E-B-AD033-1-S01,449.38648,196.19129,449.38648,202.44129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-224,No clear joist crossing,R20-RETURN-AD033,456.41315,202.44129,456.41315,202.94129,0.5,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-225,No clear joist crossing,R20-RETURN-AD035,459.38648,189.94129,459.38648,191.83462,1.8933,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-226,End support distance,F-AD036-02-S01,485.94648,121.19129,485.94648,127.44129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-227,End support distance,F-STITCH-UP-075-02-S01,540.77315,158.69129,540.77315,164.94129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-228,No clear joist crossing,F-STITCH-LOW-075-02-S01,541.50648,221.19129,541.50648,224.06129,2.87,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-229,No clear joist crossing,F-AD039-01-S01,571.74648,158.69129,571.74648,161.72796,3.0367,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-230,End support distance,F-AD040-01-S01,578.51982,214.94129,578.51982,221.19129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-231,End support distance,F-AD041-01-S01,580.91982,158.69129,580.91982,164.94129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-232,End support distance,F-AD042-01-S01,587.39982,221.19129,587.39982,227.44129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-233,No clear joist crossing,F-AD043-01-S01,603.74648,158.69129,603.74648,163.55462,4.8633,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-234,End support distance,F-AD044-01-S01,609.11982,158.69129,609.11982,164.94129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-235,No clear joist crossing,F-BALER-01-S01,620.65315,54.08796,620.65315,58.94129,4.8533,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-236,End support distance,F-TOOL-CRIB-01-S02,631.21315,22.94129,631.21315,28.94129,6.0,Plan distance 6.00 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-237,End support distance,F-TOOL-CRIB-01-S01,631.21315,52.94129,631.21315,58.94129,6.0,Plan distance 6.00 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-238,End support distance,F-AD046-01-S01,631.99982,214.94129,631.99982,221.19129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-239,End support distance,F-AD045-01-S01,632.41315,158.69129,632.41315,164.94129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-240,No clear joist crossing,R20-RETURN-TOOL-CRIB,637.70648,22.94129,637.70648,25.58129,2.64,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-241,Fitting at joist crossing,F-MAIN-I-01-S02,640.27982,158.69129,640.27982,158.69129,0.0,Direct clip would overlap F-FIT-019. Coordinate the adjacent support.
+SR-242,Fitting at joist crossing,F-MAIN-I-01-S03,640.27982,183.69129,640.27982,183.69129,0.0,Direct clip would overlap F-FIT-020. Coordinate the adjacent support.
+SR-243,Fitting at joist crossing,F-MAIN-I-01-S04,640.27982,214.94129,640.27982,214.94129,0.0,Direct clip would overlap F-FIT-021. Coordinate the adjacent support.
+SR-244,Fitting at joist crossing,F-MAIN-I-01-S05,640.27982,221.19129,640.27982,221.19129,0.0,Direct clip would overlap F-FIT-022. Coordinate the adjacent support.
+SR-245,End support distance,F-MAIN-I-01-S01,640.27982,146.19129,640.27982,152.44129,6.25,Plan distance 6.25 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-246,Long support spacing,F-MAIN-I-01-S02,640.27982,152.44129,640.27982,164.94129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-247,Long support spacing,F-MAIN-I-01-S03,640.27982,177.44129,640.27982,189.94129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-248,Long support spacing,F-MAIN-I-01-S04,640.27982,208.69129,640.27982,227.44129,18.75,Plan distance 18.75 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-249,End support distance,F-MAIN-I-01-S06,640.27982,239.94129,640.27982,246.19129,6.25,Plan distance 6.25 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-250,End support distance,F-AD047-01-S01,651.43982,208.69129,651.43982,214.94129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-251,End support distance,F-AD048-01-S01,669.21315,214.94129,669.21315,221.19129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-252,End support distance,F-AD048-01-S01,669.21315,221.19129,669.21315,226.11462,4.9233,Plan distance 4.92 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-253,No clear joist crossing,R20-RETURN-AD049,682.62648,155.58129,682.62648,158.69129,3.11,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-254,No clear joist crossing,R20-RETURN-AD050,682.63982,163.52796,682.63982,164.94129,1.4133,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-255,No clear joist crossing,R20-RETURN-AD051,683.49315,171.19129,683.49315,173.07462,1.8833,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-256,Fitting at joist crossing,F-KOL-N-15-01-S02,689.45315,158.69129,689.45315,158.69129,0.0,Direct clip would overlap F-FIT-028. Coordinate the adjacent support.
+SR-257,Fitting at joist crossing,F-KOL-N-15-01-S03,689.45315,164.94129,689.45315,164.94129,0.0,Direct clip would overlap F-FIT-029. Coordinate the adjacent support.
+SR-258,Fitting at joist crossing,F-KOL-N-15-01-S04,689.45315,171.19129,689.45315,171.19129,0.0,Direct clip would overlap F-FIT-030. Coordinate the adjacent support.
+SR-259,End support distance,F-KOL-N-15-01-S01,689.45315,146.19129,689.45315,152.44129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-260,End support distance,F-KOL-N-15-01-S05,689.45315,152.44129,689.45315,177.44129,25.0,Plan distance 25.00 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-261,Fitting at joist crossing,F-AD052-01-S02,693.91982,139.94129,693.91982,139.94129,0.0,Direct clip would overlap F-V-PF7. Coordinate the adjacent support.
+SR-262,End support distance,F-AD052-01-S02,693.91982,129.83462,693.91982,133.69129,3.8567,Plan distance 3.86 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-263,End support distance,F-AD052-01-S02,693.91982,133.69129,693.91982,146.19129,12.5,Plan distance 12.50 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-264,End support distance,F-AD053-01-S01,701.51982,171.19129,701.51982,177.44129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-265,End support distance,F-AD054-01-S01,708.50648,183.69129,708.50648,189.94129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-266,End support distance,F-AD054-01-S01,708.50648,202.44129,708.50648,208.69129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-267,No clear joist crossing,R20-RETURN-AD054,714.85315,207.98129,714.85315,208.69129,0.71,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-268,No clear joist crossing,F-AD055-01-S01,719.81315,183.69129,719.81315,186.54129,2.85,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-269,No clear joist crossing,R20-RETURN-AD056,724.18648,83.69129,724.18648,84.58129,0.89,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-270,Fitting at joist crossing,F-SABER-SB09-15-01-S01,730.41315,64.94129,730.41315,64.94129,0.0,Direct clip would overlap F-V-SABER-SB09. Coordinate the adjacent support.
+SR-271,Fitting at joist crossing,F-SABER-SB09-15-01-S02,730.41315,83.69129,730.41315,83.69129,0.0,Direct clip would overlap F-FIT-039. Coordinate the adjacent support.
+SR-272,End support distance,F-SABER-SB09-15-01-S01,730.41315,58.94129,730.41315,71.19129,12.25,Plan distance 12.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-273,End support distance,F-SABER-SB09-15-01-S02,730.41315,77.44129,730.41315,89.94129,12.5,Plan distance 12.50 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-274,No clear joist crossing,F-AD057-01-S01,734.35982,89.94129,734.35982,93.26129,3.32,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-275,End support distance,F-AD059-01-S01,741.95982,171.19129,741.95982,177.44129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-276,End support distance,F-AD058-01-S01,742.10648,214.94129,742.10648,221.19129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-277,End support distance,F-AD058-01-S01,742.10648,227.44129,742.10648,232.99462,5.5533,Plan distance 5.55 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-278,End support distance,F-SB09-1-02-S01,750.33315,89.94129,750.33315,96.19129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-279,No clear joist crossing,F-KOL-C-1-02-S01,761.81315,183.69129,761.81315,188.04796,4.3567,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-280,No clear joist crossing,R20-RETURN-AD062,765.46648,127.44129,765.46648,128.36796,0.9267,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-281,Fitting at joist crossing,F-AD063-01-S01,770.57315,227.44129,770.57315,227.44129,0.0,Direct clip would overlap AD063-EL. Coordinate the adjacent support.
+SR-282,End support distance,F-AD063-01-S01,770.57315,214.94129,770.57315,221.19129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-283,End support distance,F-AD063-01-S01,770.57315,221.19129,770.57315,227.46129,6.27,Plan distance 6.27 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-284,Fitting at joist crossing,F-KOL-S-15-02-S01,783.05315,221.19129,783.05315,221.19129,0.0,Direct clip would overlap F-FIT-049. Coordinate the adjacent support.
+SR-285,Fitting at joist crossing,F-KOL-S-15-02-S02,783.05315,227.44129,783.05315,227.44129,0.0,Direct clip would overlap F-FIT-050. Coordinate the adjacent support.
+SR-286,Fitting at joist crossing,F-KOL-S-15-02-S03,783.05315,233.69129,783.05315,233.69129,0.0,Direct clip would overlap F-FIT-051. Coordinate the adjacent support.
+SR-287,End support distance,F-KOL-S-15-02-S01,783.05315,214.94129,783.05315,239.94129,25.0,Plan distance 25.00 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-288,End support distance,F-KOL-S-15-02-S05,783.05315,239.94129,783.05315,246.19129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-289,Fitting at joist crossing,F-CMC1-01-S03,790.19982,127.44129,790.19982,127.44129,0.0,Direct clip would overlap F-FIT-053. Coordinate the adjacent support.
+SR-290,End support distance,F-CMC1-01-S02,790.19982,122.16796,790.19982,133.69129,11.5233,Plan distance 11.52 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-291,End support distance,F-CMC1-01-S01,790.19982,139.94129,790.19982,146.19129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-292,No clear joist crossing,R20-RETURN-AD065,791.45315,217.38129,791.45315,221.19129,3.81,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-293,No clear joist crossing,R20-RETURN-AD067,792.03982,226.36796,792.03982,227.44129,1.0733,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-294,No clear joist crossing,R20-RETURN-AD066,792.03982,233.69129,792.03982,234.36796,0.6767,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-295,No clear joist crossing,R20-RETURN-AD068,804.57315,88.35462,804.57315,89.94129,1.5867,No direct hanger on this span. Confirm support from adjoining pipe or a separate support detail.
+SR-296,End support distance,F-AD069-01-S01,809.03982,171.19129,809.03982,177.44129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-297,Fitting at joist crossing,F-AD070-01-S01,827.06648,189.94129,827.06648,189.94129,0.0,Direct clip would overlap AD070-EL. Coordinate the adjacent support.
+SR-298,End support distance,F-AD070-01-S01,827.06648,177.44129,827.06648,183.69129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-299,End support distance,F-AD070-01-S01,827.06648,183.69129,827.06648,190.43462,6.7433,Plan distance 6.74 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-300,End support distance,F-AD071-01-S01,831.33315,83.69129,831.33315,89.94129,6.25,Plan distance 6.25 ft exceeds the 3-ft project screening distance. Check adjoining or alternate support.
+SR-301,Fitting at joist crossing,F-MAIN-E-01-S02,842.37315,89.94129,842.37315,89.94129,0.0,Direct clip would overlap F-FIT-060. Coordinate the adjacent support.
+SR-302,Fitting at joist crossing,F-MAIN-E-01-S04,842.37315,146.19129,842.37315,146.19129,0.0,Direct clip would overlap F-FIT-061. Coordinate the adjacent support.
+SR-303,Fitting at joist crossing,F-MAIN-E-01-S06,842.37315,177.44129,842.37315,177.44129,0.0,Direct clip would overlap F-FIT-062. Coordinate the adjacent support.
+SR-304,End support distance,F-MAIN-E-01-S01,842.37315,58.94129,842.37315,64.94129,6.0,Plan distance 6.00 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
+SR-305,Long support spacing,F-MAIN-E-01-S02,842.37315,83.69129,842.37315,96.19129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-306,Long support spacing,F-MAIN-E-01-S06,842.37315,139.94129,842.37315,152.44129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-307,Long support spacing,F-MAIN-E-01-S06,842.37315,171.19129,842.37315,183.69129,12.5,Plan distance 12.50 ft exceeds the 9-ft project screening distance. Check adjoining or alternate support.
+SR-308,End support distance,F-MAIN-E-01-S07,842.37315,239.94129,842.37315,246.19129,6.25,Plan distance 6.25 ft exceeds the 4-ft project screening distance. Check adjoining or alternate support.
