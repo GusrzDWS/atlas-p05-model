@@ -1,3 +1,13 @@
+# Office IDF routing with right-angle CAT6 runs
+
+Open the model and select an office drop to trace its path to IDF-01. Use Top view to see the turns in plan. Over-limit routes opens the warehouse runs shown in red.
+
+IDF-01 serves 26 locations and 98 cables. The five new warehouse cabinets serve 134 locations and 574 cables. Office entry and access point heights require field confirmation.
+
+[Open the office routing model](./office-idf-orthogonal.html) · [Open the previous model](./prior-p05.html)
+
+<details><summary>Previous revision notes</summary>
+
 # Atlas P05 model
 
 Published coordination model: CAT6 P05 and compressed air REV17.
@@ -42,3 +52,6 @@ Length labels now start hidden. Click or tap a red run to show only its total le
 ## Selected full route to IDF
 
 Selecting a red CAT6 run now emphasizes its exact fullCablePath from outlet/AP to serving IDF with a stronger red line and white edge. Other red guides become pale gray; other CAT6 objects and labels fade through display-only cloned materials. The selected endpoint and serving IDF remain full strength, and the IDF label stays readable. The route includes existing known verticals; no path or cabinet assignment changes. Blank click/tap, Escape, another object selection or hiding the red layer restores original materials. Shared segments remain selectable through the run chooser. Physical exports and all quantities retain their original data and materials. Desktop and390×844 phone-size checks passed.
+
+
+</details>
