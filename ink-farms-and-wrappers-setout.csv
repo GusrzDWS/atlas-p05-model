@@ -1,0 +1,29 @@
+﻿Machine,Machine ID,Column center,Corner (P1 NW),X from column center,Y from column center,Next corner,Length to next corner,Overall east-west,Overall north-south
+Ink Farm · 1 from north,EQ-213A9F,2 / D,P1,54′ 5⅛″ W,2′ 11⅜″ S,P2,4′ 5″,4′ 5″,6′ 4½″
+Ink Farm · 1 from north,EQ-213A9F,2 / D,P2,50′ ⅛″ W,2′ 11⅜″ S,P3,6′ 4½″,4′ 5″,6′ 4½″
+Ink Farm · 1 from north,EQ-213A9F,2 / D,P3,50′ ⅛″ W,9′ 3⅞″ S,P4,4′ 5″,4′ 5″,6′ 4½″
+Ink Farm · 1 from north,EQ-213A9F,2 / D,P4,54′ 5⅛″ W,9′ 3⅞″ S,P1,6′ 4½″,4′ 5″,6′ 4½″
+Ink Farm · 2 from north,EQ-213B07,2 / D,P1,54′ 5⅛″ W,15′ 5″ S,P2,4′ 5″,4′ 5″,6′ 4½″
+Ink Farm · 2 from north,EQ-213B07,2 / D,P2,50′ ⅛″ W,15′ 5″ S,P3,6′ 4½″,4′ 5″,6′ 4½″
+Ink Farm · 2 from north,EQ-213B07,2 / D,P3,50′ ⅛″ W,21′ 9½″ S,P4,4′ 5″,4′ 5″,6′ 4½″
+Ink Farm · 2 from north,EQ-213B07,2 / D,P4,54′ 5⅛″ W,21′ 9½″ S,P1,6′ 4½″,4′ 5″,6′ 4½″
+Ink Farm · 3 from north,EQ-213B6F,2 / E,P1,54′ 2⅞″ W,22′ 11¼″ N,P2,4′ 5″,4′ 5″,6′ 4½″
+Ink Farm · 3 from north,EQ-213B6F,2 / E,P2,49′ 9⅞″ W,22′ 11¼″ N,P3,6′ 4½″,4′ 5″,6′ 4½″
+Ink Farm · 3 from north,EQ-213B6F,2 / E,P3,49′ 9⅞″ W,16′ 6¾″ N,P4,4′ 5″,4′ 5″,6′ 4½″
+Ink Farm · 3 from north,EQ-213B6F,2 / E,P4,54′ 2⅞″ W,16′ 6¾″ N,P1,6′ 4½″,4′ 5″,6′ 4½″
+Ink Farm · 4 from north,EQ-213C3F,2 / E,P1,54′ 2⅞″ W,11′ 4½″ N,P2,4′ 5″,4′ 5″,6′ 4½″
+Ink Farm · 4 from north,EQ-213C3F,2 / E,P2,49′ 9⅞″ W,11′ 4½″ N,P3,6′ 4½″,4′ 5″,6′ 4½″
+Ink Farm · 4 from north,EQ-213C3F,2 / E,P3,49′ 9⅞″ W,5′ 0″ N,P4,4′ 5″,4′ 5″,6′ 4½″
+Ink Farm · 4 from north,EQ-213C3F,2 / E,P4,54′ 2⅞″ W,5′ 0″ N,P1,6′ 4½″,4′ 5″,6′ 4½″
+Wrapping machine · south,EQ-22071B,13 / C,P1,25′ 10⅛″ E,15′ 8⅜″ N,P2,8′ 11″,8′ 11″,5′ 7½″
+Wrapping machine · south,EQ-22071B,13 / C,P2,34′ 9⅛″ E,15′ 8⅜″ N,P3,5′ 7½″,8′ 11″,5′ 7½″
+Wrapping machine · south,EQ-22071B,13 / C,P3,34′ 9⅛″ E,10′ ⅞″ N,P4,8′ 11″,8′ 11″,5′ 7½″
+Wrapping machine · south,EQ-22071B,13 / C,P4,25′ 10⅛″ E,10′ ⅞″ N,P1,5′ 7½″,8′ 11″,5′ 7½″
+Wrapping machine · middle,EQ-220723,13 / C,P1,25′ 10⅛″ E,24′ 4¾″ N,P2,8′ 11″,8′ 11″,5′ 7½″
+Wrapping machine · middle,EQ-220723,13 / C,P2,34′ 9⅛″ E,24′ 4¾″ N,P3,5′ 7½″,8′ 11″,5′ 7½″
+Wrapping machine · middle,EQ-220723,13 / C,P3,34′ 9⅛″ E,18′ 9¼″ N,P4,8′ 11″,8′ 11″,5′ 7½″
+Wrapping machine · middle,EQ-220723,13 / C,P4,25′ 10⅛″ E,18′ 9¼″ N,P1,5′ 7½″,8′ 11″,5′ 7½″
+Wrapping machine · north,EQ-22072B,13 / C,P1,26′ ⅛″ E,33′ 3⅛″ N,P2,8′ 11″,8′ 11″,5′ 7½″
+Wrapping machine · north,EQ-22072B,13 / C,P2,34′ 11⅛″ E,33′ 3⅛″ N,P3,5′ 7½″,8′ 11″,5′ 7½″
+Wrapping machine · north,EQ-22072B,13 / C,P3,34′ 11⅛″ E,27′ 7⅝″ N,P4,8′ 11″,8′ 11″,5′ 7½″
+Wrapping machine · north,EQ-22072B,13 / C,P4,26′ ⅛″ E,27′ 7⅝″ N,P1,5′ 7½″,8′ 11″,5′ 7½″
