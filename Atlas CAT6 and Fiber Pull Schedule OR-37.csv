@@ -165,9 +165,9 @@ C134,Wired CAT6,2,IDF-07,C134,157.693,10.18,12,0,3,10,193.881,387.763,0,193.881,
 C135,Wired CAT6,2,IDF-07,C135,168.12,10.18,12,0,3,10,204.308,408.617,0,204.308,90.967,Server-room rack entry provisionally at floor.,0,1.008,0
 C136,Wired CAT6,2,IDF-01,C136,43.35,1.72,12,0,3,10,70.25,140.499,0,70.25,225.026,Office cabinet bottom provisional at 13.9 ft AFF.,0.18,0,0
 C137,Wired CAT6,2,IDF-04,C137,101.188,17.28,39.51867,0.853,3,10,179.68,359.36,0,179.68,115.596,,7.841,0,0
-IDF-02 to IDF-07,Corporate fiber,1,IDF-02,IDF-07,427.0,17.183333,31.083333,0.77,3,10,488.57,488.57,,,,Confirm fiber specification and 10 ft handoff to server,0,-0.465,0
-IDF-03 to IDF-07,Corporate fiber,1,IDF-03,IDF-07,202.36,17.183333,31.083333,0.86,3,10,264.02,264.02,,,,Confirm fiber specification and 10 ft handoff to server,0,-0.465,0
-IDF-04 to IDF-07,Corporate fiber,1,IDF-04,IDF-07,298.62,17.183333,31.083333,0.77,3,10,360.19,360.19,,,,Confirm fiber specification and 10 ft handoff to server,0,-0.465,0
-IDF-05 to IDF-07,Corporate fiber,1,IDF-05,IDF-07,512.01,17.183333,31.083333,0.77,3,10,573.58,573.58,,,,Confirm fiber specification and 10 ft handoff to server,0,-0.465,0
-IDF-06 to IDF-07,Corporate fiber,1,IDF-06,IDF-07,631.45,17.183333,31.083333,0.77,3,10,693.02,693.02,,,,Confirm fiber specification and 10 ft handoff to server,0,-0.465,0
-IDF-01 to IDF-07,Corporate fiber,1,IDF-01,IDF-07,682.14,1.816667,31.083333,-0.394,3,10,755.83,755.83,,,,Confirm fiber specification and 10 ft handoff to server. Office cabinet bottom provisional at 13.9 ft AFF.,0,-0.465,28.645
+IDF-02 to IDF-07,Corporate fiber,1,IDF-02,IDF-07,427.0,17.183333,31.083333,0.77,3,10,488.57,488.57,,,,Corning 006T88-31180-29 confirmed. Verify 10 ft handoff to server.,0,-0.465,0
+IDF-03 to IDF-07,Corporate fiber,1,IDF-03,IDF-07,202.36,17.183333,31.083333,0.86,3,10,264.02,264.02,,,,Corning 006T88-31180-29 confirmed. Verify 10 ft handoff to server.,0,-0.465,0
+IDF-04 to IDF-07,Corporate fiber,1,IDF-04,IDF-07,298.62,17.183333,31.083333,0.77,3,10,360.19,360.19,,,,Corning 006T88-31180-29 confirmed. Verify 10 ft handoff to server.,0,-0.465,0
+IDF-05 to IDF-07,Corporate fiber,1,IDF-05,IDF-07,512.01,17.183333,31.083333,0.77,3,10,573.58,573.58,,,,Corning 006T88-31180-29 confirmed. Verify 10 ft handoff to server.,0,-0.465,0
+IDF-06 to IDF-07,Corporate fiber,1,IDF-06,IDF-07,631.45,17.183333,31.083333,0.77,3,10,693.02,693.02,,,,Corning 006T88-31180-29 confirmed. Verify 10 ft handoff to server.,0,-0.465,0
+IDF-01 to IDF-07,Corporate fiber,1,IDF-01,IDF-07,682.14,1.816667,31.083333,-0.394,3,10,755.83,755.83,,,,Corning 006T88-31180-29 confirmed. Verify 10 ft handoff to server. Office cabinet bottom provisional at 13.9 ft AFF.,0,-0.465,28.645
